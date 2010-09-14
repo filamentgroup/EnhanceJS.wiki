@@ -24,9 +24,10 @@
 		--> Result: This will run the enhance library with a custom configuration, depending on the options argument.
 </code>
 </pre>
-## Configuration
+h2. Configuration
 
-### Passing options, loading files
+h3. Passing options & loading files
+
 Options can be specified in object literal format, with key/value pairs, like this:
 <pre>
 <code>
@@ -51,7 +52,7 @@ or with real options:
 </code>
 </pre>
 
-### Specify script & style attributes
+h3.  Specify script & style attributes
 Each item in the loadStyles & loadScripts arrays can be referenced in object-literal notation as well, allowing you to configure the HTML attributes on generated script and link elements. Unspecified attributes will fall back to defaults; for example, CSS link elements will have a rel attribute of "stylesheet" unless you specify otherwise. 
 Note that object-literal and string-based references can sit alongside one another, allowing you to customize as needed.
 <pre>
@@ -70,7 +71,7 @@ enhance({
 </code>
 </pre>
 
-### Media types and queries
+h3.  Media types and queries
 With EnhanceJS, you can also take advantage of media types and queries when loading JavaScript files (a feature not available in standard HTML. You can use these media types and queries to specify CSS and JavaScript files that should apply only in certain desktop or mobile contexts!
 <pre>
 <code>
@@ -90,7 +91,7 @@ enhance({
 </code>
 </pre>
 
-### Custom properties & media types
+h3.  Custom properties & media types
 EnhanceJS provides custom properties you can leverage while linking to JS and CSS, to deliver files based on browser capabilities and conditions. First, EnhanceJS provides custom media types ("-ejs-desktop" and "-ejs-handheld") that map to CSS media-queries behind the scenes. These types are exclusive (non-cascading), and safe to use even in browsers that don't understand media queries at all (if you use "-ejs-desktop", browsers like Internet Explorer will receive a media type of "screen"). "-ejs-handheld" is shorthand for the media query "screen and (max-device-width: 1024px)", addressing tablets and handled devices. 
 We'll be refining these types and adding more in the near future.
 
@@ -111,7 +112,7 @@ enhance({
 </code>
 </pre>
 
-### Excluding media 
+h3.  Excluding media 
 In addition to the media attribute, EnhanceJS adds the "excludemedia" attribute, which allows you to specify a query that should be false
 
 <pre>
@@ -130,7 +131,7 @@ enhance({
 </code>
 </pre>
 
-### Internet Explorer conditions
+h3.  Internet Explorer conditions
 In addition to custom media types, you can use the 'iecondition' property to specify an Internet Explorer conditional comment that should be true for that file to be loaded. For example, the reference to iefixes.css below will apply in IE 7  and older.
 
 <pre>
