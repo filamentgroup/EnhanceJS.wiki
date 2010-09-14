@@ -17,13 +17,13 @@ h3. basic.css:
 <pre><code>
 	html.enhanced body { visibility: hidden; }
 	html.enhanced-incomplete body { visibility: visible; }
-</pre></code>
+</code></pre>
 
 h3. at the end of enhanced.css (or your final enhanced css file):	
 
 <pre><code>
 	html.enhanced body { visibility: visible; }
-</pre></code>
+</code></pre>
 
 Since the class name (which varies depending on your testName option) is applied immediately upon passing the test, this will allow your page to just be blank until all styles are loaded. The second rule in basic.css above will make sure the page is visible if any stylesheets fail to load.
 
@@ -38,5 +38,5 @@ its style and positioning if preferable. Using our default testName of "enhanced
 like this:
 <pre><code>
 a.enhanced_toggleResult {... css goes here... }
-</pre></code>
+</code></pre>
 Note that this class name will change based on your testName. Refer to the documentation above.
