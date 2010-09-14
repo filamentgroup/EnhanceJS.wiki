@@ -16,7 +16,7 @@ enhance({
       'b.css'
    ]
 });
-</pre></code>
+</code></pre>
 
  * Using the object syntax specifying each stylesheet in object literal syntax, you can manually set attributes on the generated link tags, like the type,media, rel (for alternate stylesheets), etc. The example above shown in this syntax:
 <pre><code>
@@ -26,7 +26,7 @@ enhance({
      {href:  'b.css'}
    ]
 });
-</pre></code>
+</code></pre>
 
  * Targeting media types and queries with media and excludemedia: These properties accept CSS media types and media queries where the stylesheet should or should not be loaded. The following demonstrates stylesheets directed to either screen or mobile.
 <pre><code>
@@ -36,7 +36,7 @@ enhance({
      {media: 'screen and (max-device-width: 480px)', href: 'js/handheld.css'}
    ]
 });
-</pre></code>
+</code></pre>
 
  * iecondition property. Optionally, you can specify an 'iecondition' property as well, to direct stylesheets to specific versions of Internet Explorer. Accepted values work like conditional comments in ie: 'IE 7', 'IE 6', 'lte IE 7', etc, or you can specify "all" or a whole number, such as 6, 7, or 8. (note that versions older than 6 will not pass the default test suite)
 <pre><code>
@@ -47,7 +47,7 @@ enhance({
       {src: 'ie.css', iecondition: 'lte IE 7'}
    ]
 });
-</pre></code>
+</code></pre>
 
 _*Note:* All these properties are available in loading script files through the loadScripts array as well._
 
@@ -63,7 +63,7 @@ enhance({
       'b.js'
    ]
 });
-</pre></code>
+</code></pre>
 
  * Using the object syntax specifying each script in object literal syntax, you can manually set attributes on the generated script tags, like the type, title, etc. The example above shown in this syntax:
 <pre><code>
@@ -73,7 +73,7 @@ enhance({
      {src:  'b.js'}
    ]
 });
-</pre></code>
+</code></pre>
 
  * Targeting media types and queries with media and excludemedia: These properties accept CSS media types and media queries where the script should or should not be loaded. The following demonstrates scripts directed to either screen or mobile.
 <pre><code>
@@ -83,7 +83,7 @@ enhance({
      {media: 'screen and (max-device-width: 480px)', src: 'js/handheld.js'}
    ]
 });
-</pre></code>
+</code></pre>
 
  * iecondition option. Optionally, you can specify an 'iecondition' property in the object as well, to direct stylesheets to specific versions of Internet Explorer. Accepted values work like conditional comments in ie: 'IE 7', 'IE 6', 'lte IE 7', etc, or you can specify "all" or a whole number, such as 6, 7, or 8. (note that versions older than 6 will not pass the default test suite)
 <pre><code>
@@ -94,7 +94,7 @@ enhance({
       {src: 'ie.js', iecondition: 'lte IE 7'}
    ]
 });
-</pre></code>
+</code></pre>
 
 _*Note:*All these properties are available in loading stylesheets through the loadStyles array as well._
 
@@ -177,7 +177,7 @@ After running the test, you can call several methods on the enhance object.
 	enhance();
 	//set cookie to false and refresh, loading low-fi version
 	enhance.forceFail();
-</pre></code>	
+</code></pre>	
 	
 The following methods and properties can be used post-test:
 h2. mediaquery
@@ -192,7 +192,7 @@ enhance.mediaquery('screen');
 //check if the browser displays the common mobile webkit media query
 enhance.mediaquery('screen and (max-device-width: 480px)');
 //returns true/false
-</pre></code>
+</code></pre>
 
 
 h2. cookiesSupported
@@ -206,7 +206,7 @@ h2. toggleMedia
 <pre><code>
 //switch experiences between screen and handheld
 enhance.toggleMedia('screen', 'screen and (max-device-width: 480px)');
-</pre></code>
+</code></pre>
 
 h2. forceFail
 * type: function
