@@ -168,7 +168,6 @@ h2. alertOnFailure
 * description: For development only. Alert failed test result. (uses alert() for wide compatibility)
 * default: false
 
-	
 h1. External Properties and Methods
 
 After running the test, you can call several methods on the enhance object. 
@@ -180,6 +179,7 @@ After running the test, you can call several methods on the enhance object.
 </code></pre>	
 	
 The following methods and properties can be used post-test:
+
 h2. query
 * type: function
 * description: run your own media query tests to see if a particular media type or query will apply before relying on it.
